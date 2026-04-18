@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp \"C:/Users/Gaston/.claude/projects/C--Users-Gaston-Desktop-landing-page-dental/69e0b687-a407-4d79-b42c-5411d900438e/tool-results/webfetch-1776524255505-xqso51.bin\" /tmp/design.tar.gz)",
+      "Bash(cd /tmp)",
+      "Bash(tar -xzvf design.tar.gz -C /tmp/design-extract)",
+      "Bash(mkdir -p /tmp/design-extract)",
+      "Bash(tar -xzvf /tmp/design.tar.gz)",
+      "Bash(cp *)",
+      "Bash(npm run *)",
+      "Bash(npx skills *)",
+      "WebFetch(domain:unsplash.com)",
+      "WebSearch",
+      "WebFetch(domain:www.pexels.com)",
+      "Bash(curl *)"
+    ]
+  }
+}
